@@ -1,0 +1,6 @@
+git init  # Initializes the Git repository in your project folder
+git add .  # Stages all your files for commit
+git commit -m "Initial commit"  # Commits your files with a message
+git remote add origin https://github.com/dg-fit/discord-client-bot-public/discord-client-bot.git
+git push -u origin main  # Pushes your code to GitHub
+
